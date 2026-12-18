@@ -1,4 +1,4 @@
-package Task06_BankAccount;
+package Task06_BankAccount.account;
 
 public abstract class BankAccount { // абстрактный метод
     public BankAccount(String owner, double balance){

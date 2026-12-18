@@ -1,4 +1,4 @@
-package Task06_BankAccount;
+package Task06_BankAccount.account;
 
 public class CreditAccount extends BankAccount {
     public CreditAccount(String owner, double balance){

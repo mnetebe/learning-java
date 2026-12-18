@@ -1,6 +1,6 @@
-package Task06_BankAccount;
+package Task06_BankAccount.account;
 
-public class SavingsAccount extends BankAccount{
+public class SavingsAccount extends BankAccount {
     public SavingsAccount(String owner, double balance, double interestRate){
         super(owner, balance);
         if (interestRate < 0) {

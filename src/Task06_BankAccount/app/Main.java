@@ -1,4 +1,8 @@
-package Task06_BankAccount;
+package Task06_BankAccount.app;
+
+import Task06_BankAccount.account.BankAccount;
+import Task06_BankAccount.account.CreditAccount;
+import Task06_BankAccount.account.SavingsAccount;
 
 import java.util.ArrayList;
 
