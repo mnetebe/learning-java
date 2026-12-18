@@ -6,7 +6,7 @@ public class CreditAccount extends BankAccount {
     }
     private double interestRate = 2.0;
 
-    public void addInterest(){
+    public void addInterest(){ // абстрактный метод
         deposit(getBalance() * (interestRate / 100.0));
         interestRate += 0.3;
     }

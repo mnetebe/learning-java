@@ -1,6 +1,6 @@
 package Task06_BankAccount;
 
-public abstract class BankAccount {
+public abstract class BankAccount { // абстрактный метод
     public BankAccount(String owner, double balance){
         if (balance < 0) {
             throw new IllegalArgumentException("Начальный баланс не может быть отрицательным");
@@ -20,7 +20,7 @@ public abstract class BankAccount {
         else if (amount <= 0) System.out.println("Введите положительное число");
         else System.out.println("Недостаточно средств");
     }
-    public abstract void addInterest();
+    public abstract void addInterest(); // абстрактный метод
     public void showBalance(){
         System.out.println("Name: " + owner + ".\nBalance: " + balance);
     }
