@@ -1,11 +1,17 @@
 package Task06_BankAccount;
 
+import java.util.ArrayList;
+
 public class Main {
-    void main(){
-        SavingsAccount bob = new SavingsAccount("Bob", 1000, 11.3);
-        bob.showBalance();
-        bob.addInterest();
-        bob.showBalance();
-        bob.addInterest();
+    public static void main(String[] args){
+        ArrayList<BankAccount> accounts = new ArrayList<>();
+        accounts.add(new SavingsAccount("Bob", 150000.0, 9.0f));
+        accounts.add(new CreditAccount("Bob", 60000.0));
+        for (BankAccount el : accounts){
+            el.showBalance();
+            el.addInterest();
+            el.showBalance();
+        }
+
     }
 }
