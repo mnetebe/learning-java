@@ -68,4 +68,5 @@ public class Hero {
                 ", hashCode=" + hashCode() +
                 '}';
     }
+    //git b2
 }
